@@ -1,8 +1,1 @@
-------------------------------------------------------------------------
-Super Calculator
-Author: Hacker T. Largebrain
-------------------------------------------------------------------------
-
-This program implements a highly efficient calculating engine for
-a pocket calculator. It includes a complete test rig to demonstrate
-that the engine works as it should.
+The result should be 6, which is the answer obtained in displayValue.

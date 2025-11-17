@@ -19,9 +19,7 @@ public class CalcEngine
      */
     public CalcEngine()
     {
-        displayValue = 0;
-        previousOperator = ' ';
-        leftOperand = 0;
+        clear();
     }
 
     /**
@@ -82,6 +80,8 @@ public class CalcEngine
     public void clear()
     {
         displayValue = 0;
+        previousOperator = ' ';
+        leftOperand = 0;
     }
 
     /**
